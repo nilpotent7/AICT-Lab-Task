@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>TechFest 2026</title>
+
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="nav">
+            <a href="index.html">Home</a>
+            <a href="register.html">Register</a>
+        </div>
+
+        <div class="hero">
+            <img src="logo.svg" alt="TechFest Logo" width="180px"/>
+            <h1>TechFest 2026</h1>
+        </div>
+
+        <h2>Registration Form</h2>
+        <form action method="post" autocomplete="on">
+            <fieldset>
+                <legend>Personal Information</legend>
+                <p>
+                    <label for="name">Full Name</label>
+                    <input id="name" placeholder="Enter your name" required minlength="32">
+                </p>
+
+                <p>
+                    <label for="email">Email</label>
+                    <input id="email" placeholder="Enter your email" required type="email">
+                </p>
+
+                <p>
+                    <label for="email">Password</label>
+                    <input id="password" placeholder="Create a password" required type="password">
+                </p>
+
+                <p>
+                    <label for="phone">Phone Number</label>
+                    <input id="phone" placeholder="Enter your phone number" required type="tel" pattern="03[0-9]{2}-[0-9]{7}">
+                </p>
+
+                <p>
+                    <label for="age">Age</label>
+                    <input id="age" placeholder="Enter your age" required type="number" min="18" max="60">
+                </p>
+
+                <br>
+
+                <fieldset>
+                    <legend>Preferred Contact Method</legend>
+                    <p>
+                        <label for="email-contact">Email</label>
+                        <input id="email-contact" type="radio" name="email" value="email">
+                    </p>
+
+                    <p>
+                        <label for="phone-contact">Phone</label>
+                        <input id="phone-contact" type="radio" name="phone" value="phone">
+                    </p>
+                </fieldset>
+
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>Competition Info</legend>
+
+                <p>
+                    <label for="visit">Date of Visit</label>
+                    <input id="visit" placeholder="Choose a date" required type="date">
+                </p>
+
+                <p>
+                    <label>Choose your activity</label>
+                    <select name="course">
+                        <option>Programming Competition</option>
+                        <option>CyberSecurity Hackathon</option>
+                        <option>Developer Workshop</option>
+                        <option>Industry Seminars</option>
+                    </select></p>
+                </p>
+
+                <p>
+                    <label>Select Seminars</label>
+                    <input type="checkbox" name="seminar1">Programming Seminar</option>
+                    <input type="checkbox" name="seminar2">CyberSecurity Seminar</option>
+                    <input type="checkbox" name="seminar3">Game Dev Seminar</option>
+                </p>
+            </fieldset>
+
+            <br>
+
+            <input type="submit" value="Register">
+            <input type="reset" value="Clear">  
+            <input type="button" value="Save As Draft" formnovalidate>  
+        </form>
+
+        <br>
+        
+        <div class="footer" id="main-footer">
+            <h2>Behroz Khan</h1>
+            <p><b>Roll Number:</b> 2610451</p>
+            <p><b>Class:</b> BSDS-F26</p>
+        </div>
+    </body>
+</html>
